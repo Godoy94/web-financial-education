@@ -2,6 +2,7 @@
   "name": "financial-education",
   "private": true,
   "scripts": {
+    "lint": "npm run lint --prefix react && npm run lint --prefix vue && npm run lint --prefix angular",
     "test": "npm test --prefix react && npm test --prefix vue && npm test --prefix angular",
     "build": "npm run build --prefix react && npm run build --prefix vue && npm run build --prefix angular",
     "dev:react": "npm run dev --prefix react",

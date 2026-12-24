@@ -12,7 +12,7 @@ describe("App", () => {
     expect(screen.getByRole("heading", { name: "A regra usada aqui" })).toBeTruthy();
     expect(screen.getByRole("link", { name: "Código no GitHub" })).toHaveProperty(
       "href",
-      "https://github.com/Godoy94/financialEducation",
+      "https://github.com/Godoy94/web-financial-education",
     );
     expect(screen.getByText(/o resultado aparece aqui/i)).toBeTruthy();
   });

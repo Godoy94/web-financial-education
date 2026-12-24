@@ -21,7 +21,7 @@ describe('App', () => {
     expect(text).toContain('A regra usada aqui');
     expect(text).toContain('O resultado aparece aqui');
 
-    const link = fixture.nativeElement.querySelector('a[href="https://github.com/Godoy94/financialEducation"]');
+    const link = fixture.nativeElement.querySelector('a[href="https://github.com/Godoy94/web-financial-education"]');
     expect(link?.textContent).toContain('Código no GitHub');
   });
 

@@ -1,6 +1,6 @@
 # Educação Financeira
 
-[![CI](https://github.com/Godoy94/financialEducation/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/financialEducation/actions/workflows/ci.yml)
+[![CI](https://github.com/Godoy94/web-financial-education/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/web-financial-education/actions/workflows/ci.yml)
 
 Calculadora que sugere um salário mensal a partir do custo fixo. O projeto nasceu como exercício de HTML, CSS e JavaScript e hoje existe em três versões, com a mesma conta, os mesmos textos de resultado e a mesma cara.
 
@@ -27,9 +27,9 @@ Cada pasta é um projeto à parte, com o próprio `package.json`. Dá para insta
 
 | Pasta | Stack | Como sobe | Endereço |
 | --- | --- | --- | --- |
-| `react/` | React 19, TypeScript, Vite, Tailwind CSS | `npm run dev` | http://localhost:5173 |
-| `vue/` | Vue 3, TypeScript, Vite, Tailwind CSS | `npm run dev` | http://localhost:5174 |
-| `angular/` | Angular 22, componentes standalone, TypeScript, Tailwind CSS | `npm run dev` | http://localhost:4200 |
+| `react/` | React 19.3, TypeScript, Vite, Tailwind CSS | `npm run dev` | http://localhost:5173 |
+| `vue/` | Vue 3.5, TypeScript, Vite, Tailwind CSS | `npm run dev` | http://localhost:5174 |
+| `angular/` | Angular 22.3, componentes standalone, TypeScript, Tailwind CSS | `npm run dev` | http://localhost:4200 |
 
 A frase da introdução cita o framework daquela pasta. O resto da tela, a conta e os recados são os mesmos. As fontes Fraunces e Source Sans 3 vão no build, e os desenhos do porquinho e das notas são os SVG que já estavam no repositório.
 
@@ -41,7 +41,7 @@ A interface abaixo é a das três versões. A única diferença visível no text
 
 Custo de R$ 2.500,00. O salário sugerido é R$ 7.500,00.
 
-![Calculadora no desktop com a saudação para Maria e o valor R$ 7.500,00](docs/desktop.png)
+![Calculadora no desktop com a saudação para Maria e o valor R$ 7.500,00](docs/screenshot.png)
 
 ### Celular
 
@@ -64,6 +64,7 @@ Troque `react` por `vue` ou `angular` para abrir as outras. `npm run preview`, n
 Na raiz, depois de instalar as três, estes atalhos passam por todas:
 
 ```bash
+npm run lint
 npm test
 npm run build
 ```
@@ -80,7 +81,7 @@ São 25 testes em cada versão. `npm run build` gera a pasta publicada: `react/d
 
 ## Integração contínua
 
-O workflow em `.github/workflows/ci.yml` roda em todo pull request e também no `master`. Para React, Vue e Angular, ele instala com `npm ci`, roda os testes e gera o build. O selo no topo aponta para esse workflow.
+O workflow em `.github/workflows/ci.yml` roda em todo pull request e também no `master`. Para React, Vue e Angular, ele instala com `npm ci`, roda o lint (`oxlint`), executa os testes e gera o build no Node 22. O selo no topo aponta para esse workflow.
 
 ## Publicação na Vercel
 
@@ -98,4 +99,4 @@ Não há API nem servidor próprio.
 
 ## Autoria
 
-Repositório de Gustavo Godoy ([Godoy94](https://github.com/Godoy94/financialEducation)).
+Repositório de Gustavo Godoy ([Godoy94](https://github.com/Godoy94/web-financial-education)).
